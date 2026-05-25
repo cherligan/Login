@@ -1,0 +1,79 @@
+.rigth
+{
+  margin-left: auto;
+}
+.left
+{
+  margin-right: auto;
+}
+.row
+{
+  display: flex;
+  box-sizing: border-box;
+  justify-content: space-between;
+  padding-right: 10px;
+  padding-left: 20px;
+  width: 100%;
+}
+.center
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.form
+{
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: column;
+  justify-content: baseline;
+  align-items: center;
+  border-radius: 30px;
+  width: 600px;
+  height: 600px;
+  background-color: #E8B4D8;
+  padding: 30px;
+}
+.email
+{
+  display: flex;
+  box-sizing: border-box;
+  border-radius: 30px;
+  width: 500px;
+  height: 90px;
+  background-color: #E8B4D8;
+  margin-bottom: 20px;
+  padding: 20px;
+  box-shadow: inset 2px 4px 10px #12111A;
+}
+.password
+{
+  display: flex;
+  box-sizing: border-box;
+  border-radius: 30px;
+  width: 500px;
+  height: 90px;
+  background-color: #E8B4D8;
+  margin-bottom: 20px;
+  padding: 20px;
+  box-shadow: inset 2px 4px 10px #12111A;
+}
+.checkbox
+{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.checkbox input
+{
+  display: none;
+}
+.checkmark
+{
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  box-shadow: inset 2px 2px 6px #12111A;
+}

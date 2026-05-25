@@ -1,0 +1,59 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  overflow-x: hidden;
+  width: 100%;
+  background: #12111A;
+}
+input
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  font-weight: 500;
+}
+input:focus
+{
+  border-color: #12111A;
+}
+h1
+{
+  font-size: 36px;
+  font-weight: 600;
+}
+span
+{
+  font-size: 24px;
+  font-weight: 400;
+  opacity: 60%;
+}
+button
+{
+  display: flex;
+  width: 500px;
+  height: 80px;
+  border-radius: 30px;
+  border: none;
+  background-color: #12111A;
+  color: #E8B4D8;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+a
+{
+  color: #12111A;
+  font-size: 24px;
+  font-weight: 550;
+}
+label
+{
+  font-size: 24px;
+  font-weight: 400;
+}

@@ -24,6 +24,7 @@
 }
 .form
 {
+  user-select: none;
   display: flex;
   box-sizing: border-box;
   flex-direction: column;
@@ -72,18 +73,16 @@
 }
 .checkmark
 {
-  width: 30px;
-  height: 30px;
-  border-radius: 10px;
-  box-shadow: 2px 2px 10px #12111A;
-}
-.checkmark-active
-{
   display: flex;
   justify-content: center;
   align-items: center;
   width: 30px;
   height: 30px;
   border-radius: 10px;
+  box-shadow: 2px 2px 10px #12111A;
+  transition: all 1s;
+}
+.checkmark.active
+{
   box-shadow: inset 2px 2px 6px #12111A;
 }

@@ -80,7 +80,7 @@
   height: 30px;
   border-radius: 10px;
   box-shadow: 2px 2px 10px #12111A;
-  transition: all 1s;
+  transition: all 0.2s;
 }
 .checkmark.active
 {

@@ -16,10 +16,11 @@ input
   font-size: 24px;
   font-weight: 500;
 }
-input:focus
+/* input[type="email"]:invalid:not(:placeholder-shown)
 {
-  border-color: #12111A;
-}
+  border: 2px solid red;
+} */
+
 h1
 {
   font-size: 36px;

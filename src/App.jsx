@@ -44,8 +44,8 @@ export default function App() {
         <form className="form" onSubmit={handleSubmit}>
           <h1>Login</h1>
           <input 
+            name='email'
             type='email' 
-            name='email' 
             className='email' 
             placeholder='Email' 
             required 
@@ -65,7 +65,7 @@ export default function App() {
               <div className={`checkmark ${checked ? "active" : ""}`}> {checked ? <FaCheck/> : ""} </div>
               Remember me
             </label>
-            <span>Forgot password?</span>
+            <span id='span-loginForgotPass'>Forgot password?</span>
           </div>
           <button type='submit'>
             Login

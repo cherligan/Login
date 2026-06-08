@@ -8,57 +8,45 @@
 }
 .row
 {
+  position: relative;
   display: flex;
   box-sizing: border-box;
   justify-content: space-between;
-  padding-right: 10px;
-  padding-left: 20px;
+  align-items: center;
   width: 100%;
 }
 .center
 {
   display: flex;
+  box-sizing: border-box;
   justify-content: center;
   align-items: center;
   height: 100vh;
 }
 .form
 {
+  position: relative;
   user-select: none;
   display: flex;
   box-sizing: border-box;
   flex-direction: column;
-  justify-content: baseline;
+  justify-content: center;
   align-items: center;
   border-radius: 30px;
-  width: 600px;
-  height: 600px;
+  min-width: 60vmin;
+  width: 30vmax;
+  min-height: 50vmin;
+  height: 60vmin;
   background-color: #E8B4D8;
   padding: 30px;
 }
 .email
 {
-  display: flex;
-  box-sizing: border-box;
-  border-radius: 30px;
-  width: 500px;
-  height: 90px;
-  background-color: #E8B4D8;
-  margin-bottom: 20px;
-  padding: 20px;
-  box-shadow: inset 2px 4px 10px #12111A;
+  margin: 20px 0px;
 }
 .password
 {
-  display: flex;
-  box-sizing: border-box;
-  border-radius: 30px;
-  width: 500px;
-  height: 90px;
-  background-color: #E8B4D8;
   margin-bottom: 20px;
-  padding: 20px;
-  box-shadow: inset 2px 4px 10px #12111A;
 }
 .checkbox
 {
@@ -76,8 +64,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 30px;
-  height: 30px;
+  width: 2.5ex;
+  height: 2.5ex;
   border-radius: 10px;
   box-shadow: 2px 2px 10px #12111A;
   transition: all 0.2s;

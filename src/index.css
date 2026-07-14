@@ -1,79 +1,31 @@
 :root {
-  font-family: Arial, Helvetica, sans-serif;
-  font-weight: 400;
+  font-family: 'Montserrat', sans-serif;
   width: max-content;
   margin: 0 auto;
   background: #12111A;
 }
-input
+@media(max-width: 430px)
 {
-  position: relative;
-  display: flex;
-  box-sizing: border-box;
-  border-radius: 25px;
-  margin-top: 0px;
-  padding: 2ex;
-  width: 100%;
-  height: 15%;
-  justify-content: center;
-  align-items: center;
-  background-color: #E8B4D8;
-  box-shadow: inset 2px 4px 10px #12111A;
-  border: none;
-  outline: none;
-  font-size: 24px;
-}
-h1
-{
-  margin: 10px;
-  font-size: 36px;
-  font-weight: 600;
-}
-span
-{
-  font-size: 16px;
-  font-weight: 400;
-}
-#span-loginForgotPass
-{
-  opacity: 60%;
-  cursor: pointer;
-}
-button
-{
-  cursor: pointer;
-  display: flex;
-  width: 100%;
-  min-height: 10%;
-  height: 15%;
-  border-radius: 25px;
-  border: none;
-  background-color: #12111A;
-  color: #E8B4D8;
-  justify-content: center;
-  align-items: center;
-  margin-top: 20px;
-  margin-bottom: 20px;
-  font-size: 28px;
-}
-a
-{
-  color: #12111A;
-  font-size: 16px;
-  font-weight: 550;
-  cursor: pointer;
-}
-label
-{
-  font-size: 20px;
-  font-weight: 400;
-}
-@media(max-width: 600px)
-{
-  .form
+  .main__center--form
   {
     width: 90vmin;
     height: 90vmin;
+  }
+  .main__checkbox
+  {
+    font-size: 16px;
+  }
+  .main__text--large
+  {
+    font-size: 32px;
+  }
+  .main__text--medium
+  {
+    font-size: 18px;
+  }
+  .main__text--small
+  {
+    font-size: 16px;
   }
 }
 @media(max-width: 400px)

@@ -40,42 +40,39 @@ export default function App() {
   }
   return (
     <>
-      <div className="center">
-        <form className="form" onSubmit={handleSubmit}>
-          <h1>Login</h1>
+      <main className="main__center">
+        <form className="main__center--form" onSubmit={handleSubmit}>
+          <h1 className='main__text--large'>Login</h1>
           <input 
+            className='main__input'
             name='email'
             type='email' 
-            className='email' 
             placeholder='Email' 
             required 
             ref={emailRef} 
           />
           <input 
+            className='main__input'
             name='password' 
             type='password'
-            className='password' 
             placeholder='Password' 
             required 
             ref={passwordRef}
           />
-          <div className='row'>
-            <label className='checkbox'>
+          <div className='form__controls'>
+            <label className='main__checkbox'>
               <input type='checkbox' checked={checked} onChange={handleCheck}></input>
-              <div className={`checkmark ${checked ? "active" : ""}`}> {checked ? <FaCheck/> : ""} </div>
+              <div className={`main__checkmark ${checked ? "active" : ""}`}> {checked ? <FaCheck/> : ""} </div>
               Remember me
             </label>
-            <span id='span-loginForgotPass'>Forgot password?</span>
+            <span className='main__text--small'>Forgot password?</span>
           </div>
-          <button type='submit'>
+          <button className='main__button' type='submit'>
             Login
           </button>
-          <div>
-            <span>Don`t have an account? </span>
-            <a>Sign Up</a>
-          </div>
+          <span className='main__text--medium'>Don`t have an account? <b><a>Sign Up</a></b></span>
         </form>
-      </div>
+      </main>
     </>
   )
 }

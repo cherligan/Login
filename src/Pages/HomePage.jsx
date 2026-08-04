@@ -1,12 +1,18 @@
 import { Link } from 'react-router-dom';
 import { useContext } from 'react';
 import { AuthContext } from '../components/AuthProvider';
+import { PrivateHomePage } from './PrivateHomePage';
 const HomePage = () =>
 {
     const {isAuth} = useContext(AuthContext);
     return(
         <>
-            {isAuth ? <h1>Вы авторизованы</h1> : <h1>Вы не авторизованы</h1>}
+            {isAuth ? <PrivateHomePage/> : 
+            <div>
+                <h1 style={{color: 'white'}}>Вы не авторизованы</h1>
+                <Link to='/login'>Авторизоваться</Link>
+            </div>
+                }
         </>
     )
 }

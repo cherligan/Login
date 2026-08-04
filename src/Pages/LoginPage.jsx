@@ -1,5 +1,5 @@
 import { useState, useRef, useContext } from 'react';
-import { Navigate } from 'react-router-dom';
+import { Navigate, replace, useNavigate } from 'react-router-dom';
 import { FaCheck } from "react-icons/fa6";
 import { AuthContext } from '../components/AuthProvider';
 const LoginPage = () =>
@@ -8,10 +8,12 @@ const LoginPage = () =>
 
     const [clicked, setClick] = useState(false);
     const {isAuth, login} = useContext(AuthContext);
+
+    const navigate = useNavigate();
     const handleLogin = () =>
     {
       login();
-      {<Navigate to={'profile'}/>}
+      navigate('/', replace);
     }
 
     function handleCheck()

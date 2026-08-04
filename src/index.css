@@ -4,6 +4,10 @@
   margin: 0 auto;
   background: #12111A;
 }
+:root[data-theme='light']{
+  background: white;
+}
+
 @media(max-width: 430px)
 {
   .main__center--form

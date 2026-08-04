@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom"
 import { useContext } from 'react';
-import { ThemeContext } from '../components/ThemeProvider';
+import { ThemeContext } from '../provider/ThemeProvider';
 const OverviewPage = () =>
 {
     const {isDark, toggleTheme} = useContext(ThemeContext);

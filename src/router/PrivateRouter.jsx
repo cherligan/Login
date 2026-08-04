@@ -1,6 +1,6 @@
 import { Link, Outlet } from 'react-router-dom';
 import { useContext } from 'react';
-import { AuthContext } from '../components/AuthProvider';
+import { AuthContext } from '../provider/AuthProvider';
 const PrivateRouter = () =>
 {
     const {isAuth} = useContext(AuthContext)

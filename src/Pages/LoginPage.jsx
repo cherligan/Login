@@ -1,7 +1,7 @@
 import { useState, useRef, useContext } from 'react';
 import { Navigate, replace, useNavigate } from 'react-router-dom';
 import { FaCheck } from "react-icons/fa6";
-import { AuthContext } from '../components/AuthProvider';
+import { AuthContext } from '../provider/AuthProvider';
 const LoginPage = () =>
 {
     const [checked, setChecked] = useState(false);

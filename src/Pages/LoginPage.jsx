@@ -13,7 +13,7 @@ const LoginPage = () =>
     const handleLogin = () =>
     {
       login();
-      navigate('/', replace);
+      navigate('/profile');
     }
 
     function handleCheck()

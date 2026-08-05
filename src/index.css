@@ -1,13 +1,15 @@
 :root {
   font-family: 'Montserrat', sans-serif;
   width: max-content;
-  margin: 0 auto;
   background: #12111A;
 }
 :root[data-theme='light']{
   background: white;
 }
-
+body
+{
+  margin: 0;
+}
 @media(max-width: 430px)
 {
   .main__center--form

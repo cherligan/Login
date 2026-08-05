@@ -1,11 +1,12 @@
 import { Outlet } from "react-router-dom"
-
+import { Sidebar } from '../components/sidebar/Sidebar';
+import { Header } from "../components/header/Header";
 const PrivateLayout = () =>
 {
     return(
         <>
-            <header>HEADER</header>
-            <div>Боковое меню</div>
+            <Header/>
+            <Sidebar/>
             <Outlet/>
         </>
     )

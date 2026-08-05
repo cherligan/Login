@@ -2,12 +2,12 @@ import { Routes, Route } from 'react-router-dom';
 import { useRef, useState } from 'react'
 import "./App.css"
 import "./index.css"
-import { LoginPage } from './Pages/LoginPage';
-import { HomePage } from './Pages/HomePage';
-import { ProfilePage } from './Pages/ProfilePage';
-import { OverviewPage } from './Pages/OverviewPage';
-import { PrivateRouter } from './components/PrivateRouter';
-import { PrivateLayout } from './components/PrivateLayout';
+import { LoginPage } from './pages/LoginPage';
+import { HomePage } from './pages/HomePage';
+import { ProfilePage } from './pages/ProfilePage';
+import { OverviewPage } from './pages/OverviewPage';
+import { PrivateRouter } from './router/PrivateRouter';
+import { PrivateLayout } from './layout/PrivateLayout';
 
 export default function App() {
   return (

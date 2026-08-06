@@ -6,10 +6,8 @@ const OverviewPage = () =>
     const {isDark, toggleTheme} = useContext(ThemeContext);
     return(
         <>
-        <h2 style={{color: 'white'}}>Вы авторизованы</h2>
-        <Link to='/profile'>Профиль</Link>
+        <h2>Вы авторизованы</h2>
         <button onClick={toggleTheme}>Поменять тему</button>
-        
         </>
     )
 }

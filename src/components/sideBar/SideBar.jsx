@@ -2,9 +2,9 @@ import  styles  from './Sidebar.module.css';
 const Sidebar = () =>
 {
     return(
-        <div className={styles.sidebar}>
+        <aside className={styles.sidebar}>
             <h1>SideBar</h1>
-        </div>
+        </aside>
     )
 }
 export {Sidebar}

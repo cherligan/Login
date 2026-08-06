@@ -1,9 +1,9 @@
 :root {
   font-family: 'Montserrat', sans-serif;
-  width: max-content;
   background: #12111A;
 }
-:root[data-theme='light']{
+:root[data-theme='light']
+{
   background: white;
 }
 body

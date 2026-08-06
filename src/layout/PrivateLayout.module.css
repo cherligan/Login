@@ -1,0 +1,16 @@
+.layout
+{
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: 80px 1fr;
+    grid-template-areas: 
+    'header header'
+    'sidebar content';
+    height: 100vh;
+}
+.content
+{
+    display: flex;
+    grid-area: content;
+    width: 100%;
+}

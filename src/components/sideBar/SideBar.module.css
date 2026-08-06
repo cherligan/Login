@@ -1,6 +1,6 @@
 .sidebar
 {
-    width: 200px;
+    grid-area: sidebar;
+    display: flex;
     background: gray;
-    height: 100vh;
 }

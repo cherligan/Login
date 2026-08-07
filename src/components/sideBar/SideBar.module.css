@@ -5,7 +5,8 @@
     flex-direction: column;
     align-items: start;
     gap: 10px;
-    background: gray;
+    background: var(--sidebar-bg);
+    color: var(--text-color);
 }
 .element
 {

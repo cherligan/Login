@@ -2,6 +2,10 @@ import { Routes, Route } from 'react-router-dom';
 import { useRef, useState } from 'react'
 import "./App.css"
 import "./index.css"
+
+import "./styles/reset.css"
+import "./styles/globals.css"
+import "./styles/variables.css"
 import { LoginPage } from './pages/login/LoginPage';
 import { HomePage } from './pages/HomePage';
 import { ProfilePage } from './pages/ProfilePage';

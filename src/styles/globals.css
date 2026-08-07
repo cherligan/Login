@@ -1,0 +1,15 @@
+:root
+{
+    font-family: 'Montserrat', sans-serif;
+}
+html,
+body
+{
+    width: 100%;
+    min-height: 100vh;
+}
+body
+{
+    background: var(--bg-color);
+    color: var(--text-color);
+}

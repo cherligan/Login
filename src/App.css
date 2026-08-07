@@ -1,7 +1,4 @@
-*
-{
-  box-sizing: border-box;
-}
+
 @font-face{
   font-family: 'Montserrat';
   src: url('/fonts/static/Montserrat-Bold.woff2') format('woff2');

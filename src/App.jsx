@@ -2,7 +2,7 @@ import { Routes, Route } from 'react-router-dom';
 import { useRef, useState } from 'react'
 import "./App.css"
 import "./index.css"
-import { LoginPage } from './pages/LoginPage';
+import { LoginPage } from './pages/login/LoginPage';
 import { HomePage } from './pages/HomePage';
 import { ProfilePage } from './pages/ProfilePage';
 import { OverviewPage } from './pages/OverviewPage';

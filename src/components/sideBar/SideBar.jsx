@@ -4,8 +4,8 @@ const Sidebar = () =>
 {
     return(
         <aside className={styles.sidebar}>
-            <Link to='/overview'>Overview</Link>
-            <Link to='/profile'>Profile</Link>
+            <Link to='/overview' className={styles.element}>Overview</Link>
+            <Link to='/profile' className={styles.element}>Profile</Link>
         </aside>
     )
 }

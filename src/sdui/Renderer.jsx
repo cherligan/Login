@@ -8,6 +8,15 @@ const Renderer = ({data}) =>
         return null;
     }
 
-    return <Component {...data} />
+    return(
+        <Component {...data}>
+            {data.children?.map((child, index) => (
+                <Renderer
+                    key={index}
+                    data={child}
+                />
+            ))}
+        </Component>
+    )
 }
 export {Renderer}

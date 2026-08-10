@@ -1,22 +1,50 @@
-[
+{
+    "sidebar": 
     {
-        "type": "button",
-        "text": "Сохранить"
+        "items": 
+        [
+            {
+                "type": "link",
+                "text": "Overview",
+                "to": "/overview"
+            },
+            {
+                "type": "link",
+                "text": "Profile",
+                "to": "/profile"
+            },
+            {
+                "type": "link",
+                "text": "Settings",
+                "to": "/settings"
+            }
+        ]
     },
+    "content":
     {
-        "type": "title",
-        "text": "Overview Page"
-    },
-    {
-        "type": "label",
-        "text": "Something text to check work of SDUI label"
-    },
-    {
-        "type": "label2",
-        "text": "Something text to check work of SDUI label2"
-    },
-    {
-        "type": "toggle",
-        "value": "off"
+        "type": "page",
+        "children":
+        [
+            {
+                "type": "title",
+                "text": "Overview Page"
+            },
+            {
+                "type": "label",
+                "text": "Something text to check work of SDUI label"
+            },
+            {
+                "type": "label2",
+                "text": "Something text to check work of SDUI label2"
+            },
+            {
+                "type": "toggle",
+                "value": false
+            },
+            {
+                "type": "button",
+                "text": "Сохранить"
+            }
+        ]
     }
-]
+}

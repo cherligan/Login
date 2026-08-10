@@ -1,0 +1,22 @@
+[
+    {
+        "type": "button",
+        "text": "Сохранить"
+    },
+    {
+        "type": "title",
+        "text": "Overview Page"
+    },
+    {
+        "type": "label",
+        "text": "Something text to check work of SDUI label"
+    },
+    {
+        "type": "label2",
+        "text": "Something text to check work of SDUI label2"
+    },
+    {
+        "type": "toggle",
+        "value": "off"
+    }
+]

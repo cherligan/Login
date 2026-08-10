@@ -1,9 +1,20 @@
 import { Link } from "react-router-dom"
+
+import  testData  from '../sdui/testData.json';
+import { Renderer } from '../sdui/Renderer';
+
 const OverviewPage = () =>
 {
     return(
         <>
-        <h2>Вы авторизованы</h2>
+        <div>
+            {testData.map((item, index) => (
+                    <Renderer
+                    key={index}
+                    data={item}
+                />
+            ))}
+        </div>
         </>
     )
 }

@@ -4,7 +4,8 @@
     display: flex;
     flex-direction: column;
     align-items: start;
-    background: var(--sidebar-bg);
+    background: var(--surface-color);
+    border-right: 2px solid var(--border-color);
 }
 .link,
 .active

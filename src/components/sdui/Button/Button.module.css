@@ -4,4 +4,6 @@
     border: none;
     border-radius: 10px;
     cursor: pointer;
+    background-color: var(--primary-color);
+    color: var(--text-color);
 }

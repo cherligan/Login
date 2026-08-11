@@ -1,0 +1,26 @@
+{
+        "type": "page",
+        "children":
+        [
+            {
+                "type": "title",
+                "text": "Profile Page"
+            },
+            {
+                "type": "label",
+                "text": "Here you can change profile info"
+            },
+            {
+                "type": "label2",
+                "text": "Secondary text, nothing important"
+            },
+            {
+                "type": "toggle",
+                "value": true
+            },
+            {
+                "type": "button",
+                "text": "Сохранить"
+            }
+        ]
+    }

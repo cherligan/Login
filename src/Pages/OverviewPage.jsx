@@ -1,11 +1,10 @@
-import { Link } from "react-router-dom"
-import testData from '../sdui/testData.json';
+import overview from '../sdui/overview.json';
 import { Renderer } from '../sdui/Renderer';
 
 const OverviewPage = () =>
 {
     return(
-        <Renderer data={testData.content}/>
+        <Renderer data={overview}/>
     )
 }
 export {OverviewPage}

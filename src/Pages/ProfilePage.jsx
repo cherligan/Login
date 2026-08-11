@@ -1,9 +1,9 @@
+import { Renderer } from '../sdui/Renderer';
+import  profile  from '../sdui/profile.json';
 const ProfilePage = () =>
 {
     return(
-        <>
-        <h2>ProfilePage</h2>
-        </>
+        <Renderer data={profile} />
     )
 }
 export {ProfilePage}

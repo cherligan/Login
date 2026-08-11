@@ -1,5 +1,4 @@
 import { Routes, Route } from 'react-router-dom';
-import { useRef, useState } from 'react'
 import "./App.css"
 import "./index.css"
 
@@ -12,6 +11,7 @@ import { ProfilePage } from './pages/ProfilePage';
 import { OverviewPage } from './pages/OverviewPage';
 import { PrivateRouter } from './router/PrivateRouter';
 import { PrivateLayout } from './layout/PrivateLayout';
+import { SettingsPage } from './pages/SettingsPage';
 
 export default function App() {
   return (
@@ -23,6 +23,7 @@ export default function App() {
           <Route element={<PrivateLayout/>}>
             <Route path='profile' element={<ProfilePage/>}/>
             <Route path='overview' element={<OverviewPage/>}/>
+            <Route path='settings' element={<SettingsPage/>}/>
           </Route>
         </Route>
     </Routes>

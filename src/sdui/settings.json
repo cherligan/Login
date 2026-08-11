@@ -1,0 +1,28 @@
+{
+        "type": "page",
+        "children":
+        [
+            {
+                "type": "title",
+                "text": "Settings"
+            },
+            {
+                "type": "container",
+                "children":
+                [
+                    {
+                        "type": "label",
+                        "text": "Here you can change profile info"
+                    },
+                    {
+                        "type": "toggle",
+                        "value": true
+                    }
+                ]
+            },
+            {
+                "type": "button",
+                "text": "Сохранить"
+            }
+        ]
+    }

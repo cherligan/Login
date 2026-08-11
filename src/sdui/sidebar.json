@@ -1,0 +1,20 @@
+{
+    "items": 
+    [
+        {
+        "type": "link",
+        "text": "Overview",
+        "to": "/overview"
+        },
+        {
+            "type": "link",
+            "text": "Profile",
+            "to": "/profile"
+        },
+        {
+            "type": "link",
+            "text": "Settings",
+            "to": "/settings"
+        }
+    ]
+}

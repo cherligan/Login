@@ -15,10 +15,6 @@
                 "text": "Something text to check work of SDUI label2"
             },
             {
-                "type": "toggle",
-                "value": false
-            },
-            {
                 "type": "button",
                 "text": "Сохранить"
             }

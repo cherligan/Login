@@ -15,10 +15,6 @@
                 "text": "Secondary text, nothing important"
             },
             {
-                "type": "toggle",
-                "value": true
-            },
-            {
                 "type": "button",
                 "text": "Сохранить"
             }

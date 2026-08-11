@@ -5,6 +5,8 @@
 
     --header-bg: #1d1c29;
     --sidebar-bg: #232232;
+    --sidebar-active: #1a1a25;
+    --sidebar-hover: #1f1f2c;
 
     --primary-color: #6c63ff;
     --border-color: #353446;
@@ -16,6 +18,8 @@
 
     --header-bg: #f3f3f3;
     --sidebar-bg: #ececec;
+    --sidebar-active: #bdb9b9;
+    --sidebar-hover: #e2e1e1;
 
     --primary-color: #5b4df5;
     --border-color: #d6d6d6;

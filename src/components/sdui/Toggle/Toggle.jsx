@@ -8,7 +8,6 @@ const Toggle = ({value}) =>
     const handleToggle = () =>
     {
         toggleChange();
-        console.log(`toggle: ${toggle}`)
     }
     return(
         <div className={toggle ? styles.toggleOff : styles.toggleOn} onClick={handleToggle}>

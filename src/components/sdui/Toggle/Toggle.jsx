@@ -4,13 +4,8 @@ import { SettingsContext } from '../../../provider/SettingsProvider';
 const Toggle = ({value}) =>
 {
     const {toggle, toggleChange} = useContext(SettingsContext);
-
-    const handleToggle = () =>
-    {
-        toggleChange();
-    }
     return(
-        <div className={toggle ? styles.toggleOff : styles.toggleOn} onClick={handleToggle}>
+        <div className={toggle ? styles.toggleOff : styles.toggleOn} onClick={toggleChange}>
             <div className={styles.round}></div>
         </div>
     )

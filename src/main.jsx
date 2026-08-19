@@ -6,16 +6,22 @@ import { AuthProvider } from './provider/AuthProvider.jsx';
 import { ThemeProvider } from './provider/ThemeProvider.jsx';
 import { SettingsProvider } from './provider/SettingsProvider.jsx';
 
+import '@mantine/core/styles.css';
+
+import { MantineProvider } from '@mantine/core';
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <AuthProvider>
-      <ThemeProvider>
-        <SettingsProvider>
-          <BrowserRouter>
-            <App />
-          </BrowserRouter>
-        </SettingsProvider>
-      </ThemeProvider>
-    </AuthProvider>
+    <MantineProvider>
+      <AuthProvider>
+        <ThemeProvider>
+          <SettingsProvider>
+            <BrowserRouter>
+              <App />
+            </BrowserRouter>
+          </SettingsProvider>
+        </ThemeProvider>
+      </AuthProvider>
+    </MantineProvider>
   </StrictMode>,
 )

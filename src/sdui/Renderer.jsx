@@ -1,14 +1,12 @@
 import { componentMap } from './componentMap';
 
-const Renderer = ({data}) =>
-{
+export const Renderer = ({ data }) => {
     const Component = componentMap[data.type];
-    if(!Component) 
-    {
+    if (!Component) {
         return null;
     }
 
-    return(
+    return (
         <Component {...data}>
             {data.children?.map((child, index) => (
                 <Renderer
@@ -19,4 +17,3 @@ const Renderer = ({data}) =>
         </Component>
     )
 }
-export {Renderer}

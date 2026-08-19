@@ -5,14 +5,15 @@ import { Title } from '../components/sdui/Title/Title';
 import { Toggle } from '../components/sdui/Toggle/Toggle';
 import { Page } from '../components/sdui/Type/Page/Page';
 import { Container } from '../components/sdui/Type/Container/Container';
+import { Form } from '../components/sdui/Form/Form';
 
-const componentMap = {
+export const componentMap = {
     page: Page,
     container: Container,
     button: Button,
     title: Title,
     label: Label,
     label2: Label2,
-    toggle: Toggle
+    toggle: Toggle,
+    form: Form
 };
-export {componentMap}

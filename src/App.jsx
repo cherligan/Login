@@ -5,27 +5,31 @@ import "./index.css"
 import "./styles/reset.css"
 import "./styles/globals.css"
 import "./styles/variables.css"
-import { LoginPage } from './pages/login/LoginPage';
-import { HomePage } from './pages/HomePage';
-import { ProfilePage } from './pages/ProfilePage';
-import { OverviewPage } from './pages/OverviewPage';
+import { LoginPage } from './Pages/login/LoginPage';
+import { HomePage } from './Pages/HomePage';
 import { PrivateRouter } from './router/PrivateRouter';
 import { PrivateLayout } from './layout/PrivateLayout';
-import { SettingsPage } from './pages/SettingsPage';
+import { useMemo } from 'react';
+
+import appData from './sdui/app.json'
+import { Renderer } from './sdui/Renderer';
 
 export default function App() {
+
+  const routes = useMemo(() => appData.children.map(({ type, href, children }) => (
+    <Route key={href} path={href} element={<Renderer data={{ type, href, children }} />} />
+  )), [])
+
   return (
     <>
     <Routes>
         <Route path='/' element={<HomePage/>}/>
         <Route path='login' element={<LoginPage />} />
-        <Route element={<PrivateRouter/>}>
+        <Routes element={<PrivateRouter/>}>
           <Route element={<PrivateLayout/>}>
-            <Route path='profile' element={<ProfilePage/>}/>
-            <Route path='overview' element={<OverviewPage/>}/>
-            <Route path='settings' element={<SettingsPage/>}/>
+            {routes}
           </Route>
-        </Route>
+        </Routes>
     </Routes>
     </>
   )

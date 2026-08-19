@@ -15,6 +15,7 @@
                         "text": "Here you can change profile info"
                     },
                     {
+                        "name": "enableVpsProtocol",
                         "type": "toggle",
                         "value": true
                     }

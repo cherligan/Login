@@ -3,7 +3,7 @@ export const AuthContext = createContext();
 
 const AuthProvider = ({children}) =>
 {
-    const [isAuth, setIsAuth] = useState(false);
+    const [isAuth, setIsAuth] = useState(true);
     const login = () =>
     {
         setIsAuth(true);

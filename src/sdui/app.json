@@ -1,0 +1,77 @@
+{
+  "type": "app",
+  "children": [
+    {
+      "type": "page",
+      "href": "/overview",
+      "children": [
+        {
+          "type": "title",
+          "text": "Overview Page"
+        },
+        {
+          "type": "label",
+          "text": "Something text to check work of SDUI label"
+        },
+        {
+          "type": "label2",
+          "text": "Something text to check work of SDUI label2"
+        },
+        {
+          "type": "button",
+          "text": "Сохранить"
+        }
+      ]
+    },
+    {
+      "href": "/settings",
+      "type": "page",
+      "children": [
+        {
+          "type": "title",
+          "text": "Settings"
+        },
+        {
+          "type": "container",
+          "children": [
+            {
+              "type": "label",
+              "text": "Here you can change profile info"
+            },
+            {
+              "name": "enableVpsProtocol",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Сохранить"
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "href": "/profile",
+      "children": [
+        {
+          "type": "title",
+          "text": "Profile Page"
+        },
+        {
+          "type": "label",
+          "text": "Here you can change profile info"
+        },
+        {
+          "type": "label2",
+          "text": "Secondary text, nothing important"
+        },
+        {
+          "type": "button",
+          "text": "Сохранить"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import  styles  from './Sidebar.module.css';
+import  styles  from './SideBar.module.css';
 import { NavLink } from 'react-router-dom';
 
 

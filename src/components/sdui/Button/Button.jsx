@@ -1,8 +1,9 @@
+import { Button as MantineButton } from '@mantine/core';
+
 import styles from './Button.module.css';
-const Button = ({text}) =>
-{
-    return(
-        <button className={styles.button}>{text}</button>
+
+export const Button = ({ text, buttonType }) => {
+    return (
+        <MantineButton type={buttonType} className={styles.button}>{text}</MantineButton>
     )
 }
-export {Button}

@@ -1,8 +1,9 @@
+import { Title } from '@mantine/core';
+
 import styles from './Label.module.css';
-const Label = ({text}) =>
-{
-    return(
-        <h1 className={styles.text}>{text}</h1>
+
+export const Label = ({ text }) => {
+    return (
+        <Title order={1} className={styles.text}>{text}</Title>
     )
 }
-export {Label}

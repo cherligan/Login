@@ -11,18 +11,25 @@
                 "children":
                 [
                     {
-                        "type": "label",
-                        "text": "Here you can change profile info"
-                    },
-                    {
-                        "type": "toggle",
-                        "value": true
+                        "type": "form",
+                        "children": [
+                            {
+                                "type": "label",
+                                "text": "Here you can change profile info"
+                            },
+                            {
+                                "type": "toggle",
+                                "name": "isSecureProtocol",
+                                "value": true
+                            },
+                            {
+                                "type": "button",
+                                "buttonType": "submit",
+                                "text": "Сохранить"
+                            }
+                        ]
                     }
                 ]
-            },
-            {
-                "type": "button",
-                "text": "Сохранить"
             }
         ]
     }

@@ -1,9 +1,9 @@
 .button
 {
     padding: 10px 20px;
-    border: none;
+    /* border: none;
     border-radius: 10px;
     cursor: pointer;
     background-color: var(--primary-color);
-    color: var(--text-color);
+    color: var(--text-color); */
 }

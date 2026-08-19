@@ -5,13 +5,13 @@ import "./index.css"
 import "./styles/reset.css"
 import "./styles/globals.css"
 import "./styles/variables.css"
-import { LoginPage } from './pages/login/LoginPage';
-import { HomePage } from './pages/HomePage';
-import { ProfilePage } from './pages/ProfilePage';
-import { OverviewPage } from './pages/OverviewPage';
+import { LoginPage } from './Pages/login/LoginPage';
+import { HomePage } from './Pages/HomePage';
+import { ProfilePage } from './Pages/ProfilePage';
+import { OverviewPage } from './Pages/OverviewPage';
 import { PrivateRouter } from './router/PrivateRouter';
 import { PrivateLayout } from './layout/PrivateLayout';
-import { SettingsPage } from './pages/SettingsPage';
+import { SettingsPage } from './Pages/SettingsPage';
 
 export default function App() {
   return (

@@ -1,22 +1,21 @@
 {
-        "type": "page",
-        "children":
-        [
-            {
-                "type": "title",
-                "text": "Overview Page"
-            },
-            {
-                "type": "label",
-                "text": "Something text to check work of SDUI label"
-            },
-            {
-                "type": "label2",
-                "text": "Something text to check work of SDUI label2"
-            },
-            {
-                "type": "button",
-                "text": "Сохранить"
-            }
-        ]
-    }
+    "type": "page",
+    "children": [
+        {
+            "type": "title",
+            "text": "Overview Page"
+        },
+        {
+            "type": "label",
+            "text": "Something text to check work of SDUI label"
+        },
+        {
+            "type": "label2",
+            "text": "Something text to check work of SDUI label2"
+        },
+        {
+            "type": "button",
+            "text": "Сохранить"
+        }
+    ]
+}

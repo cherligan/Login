@@ -1,83 +1,62 @@
-import { useState, useRef, useContext } from 'react';
-import { Navigate, replace, useNavigate } from 'react-router-dom';
-import { FaCheck } from "react-icons/fa6";
+import { useContext } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { AuthContext } from '../../provider/AuthProvider';
-import styles from './LoginPage.module.css';
-const LoginPage = () =>
+
+import { Center, Flex, Checkbox, Container, TextInput, Button } from '@mantine/core';
+import { useForm } from '@mantine/form';
+export const LoginPage = () =>
 {
-  const [checked, setChecked] = useState(false);
-
-  const [clicked, setClick] = useState(false);
-  const {isAuth, login} = useContext(AuthContext);
-
+  const {login} = useContext(AuthContext);
   const navigate = useNavigate();
 
-  function handleCheck()
+  const form = useForm({
+    mode: 'uncontrolled',
+    initialValues: 
+    {
+      email: '',
+      password: '',
+      remember: false,
+    },
+    validate: 
+    {
+      email: (value) => (/^\S+@\S+$/.test(value) ? null : 'Invalid email'),
+    },
+  });
+  const handleSubmit = (values) =>
   {
-    setChecked(!checked);
+    login();
+    console.log(values);
+    navigate('/profile');
   }
-
-  const emailRef = useRef(null);
-  const passwordRef = useRef(null);
-  const validateEmail = (email) =>
-  {
-      const cleanEmail = email.trim();
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      return emailRegex.test(cleanEmail);
-  };
-  const handleSubmit = (e) =>
-  {
-      e.preventDefault();
-
-      const emailValue = emailRef.current.value;
-      const passwordValue = passwordRef.current.value;
-
-      const isEmailValid = validateEmail(emailValue);
-      if(!isEmailValid)
-      {
-      alert('Укажите корректный адрес электронной почты');
-      return;
-      }
-      login();
-      navigate('/profile');
-      console.log("Валидация пройдена! Данные: ", {email: emailValue, password: passwordValue, checked});
-      setClick(!clicked);
-  }
-
   return(
-      <main className={styles.main}>
-      <form className={styles.form} onSubmit={handleSubmit}>
-        <h1 className={styles.text__large}>Login</h1>
-        <input 
-          className={styles.input}
-          name='email'
-          type='email' 
-          placeholder='Email' 
-          required 
-          ref={emailRef} 
-        />
-        <input 
-          className={styles.input}
-          name='password' 
-          type='password'
-          placeholder='Password' 
-          required 
-          ref={passwordRef}
-        />
-        <div className={styles.form__controls}>
-          <label className={styles.checkbox}>
-            <input type='checkbox' checked={checked} onChange={handleCheck}></input>
-            <div className={`${styles.checkmark} ${checked ? "active" : ""}`}> {checked ? <FaCheck/> : ""} </div>
-            Remember me
-          </label>
-          <span className={styles.text__small}>Forgot password?</span>
-        </div>
-        <button className={styles.button} type='submit'  >
-          Login
-        </button>
-        <span className={styles.text__medium}>Don`t have an account? <b><a>Sign Up</a></b></span>
-      </form>
-    </main>
+    <Center maw={screen} h={950}>
+      <Container w={400} bg='grey' pb='md' bdrs={30}>
+        <form onSubmit={form.onSubmit(handleSubmit)}>
+          <Flex gap='md' direction='column' align='stretch'>
+            <h1>Login</h1>
+            <TextInput
+              size='lg'
+              placeholder='email'
+              key={form.key('email')}
+              {...form.getInputProps('email')}
+            />
+            <TextInput
+              size='lg'
+              placeholder='password'
+              type='password'
+              key={form.key('password')}
+              {...form.getInputProps('password')}
+            />
+            <Checkbox
+              size='md'
+              label='Remember me'
+              key={form.key('remember')}
+              {...form.getInputProps('remember', {type: 'checkbox'})}
+            />
+            <Button type='submit' size='lg'>login</Button>
+          </Flex>
+        </form>
+      </Container>
+    </Center>
   )
 }
-export {LoginPage}

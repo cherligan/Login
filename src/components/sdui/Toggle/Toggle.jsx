@@ -1,11 +1,8 @@
-import { useContext, useState } from 'react';
 import styles from './Toggle.module.css';
-import { SettingsContext } from '../../../provider/SettingsProvider';
-const Toggle = ({value}) =>
+const Toggle = () =>
 {
-    const {toggle, toggleChange} = useContext(SettingsContext);
     return(
-        <div className={toggle ? styles.toggleOff : styles.toggleOn} onClick={toggleChange}>
+        <div>
             <div className={styles.round}></div>
         </div>
     )

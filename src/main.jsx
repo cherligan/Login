@@ -3,19 +3,19 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom';
 import App from './App.jsx'
 import { AuthProvider } from './provider/AuthProvider.jsx';
-import { ThemeProvider } from './provider/ThemeProvider.jsx';
-import { SettingsProvider } from './provider/SettingsProvider.jsx';
+
+import { MantineProvider } from '@mantine/core';
+import '@mantine/core/styles.css'
+import { theme } from './theme/Theme.js';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <AuthProvider>
-      <ThemeProvider>
-        <SettingsProvider>
-          <BrowserRouter>
-            <App />
-          </BrowserRouter>
-        </SettingsProvider>
-      </ThemeProvider>
-    </AuthProvider>
+    <MantineProvider theme={theme}>
+      <AuthProvider>
+        <BrowserRouter>
+          <App />
+        </BrowserRouter>
+      </AuthProvider>
+    </MantineProvider>
   </StrictMode>,
 )

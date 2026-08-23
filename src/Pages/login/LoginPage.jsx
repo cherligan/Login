@@ -1,12 +1,12 @@
 import { useContext } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { replace, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../../provider/AuthProvider';
 
 import { Center, Flex, Checkbox, Container, TextInput, Button } from '@mantine/core';
 import { useForm } from '@mantine/form';
 export const LoginPage = () =>
 {
-  const {login} = useContext(AuthContext);
+  const {isAuth, login} = useContext(AuthContext);
   const navigate = useNavigate();
 
   const form = useForm({
@@ -30,10 +30,10 @@ export const LoginPage = () =>
   }
   return(
     <Center maw={screen} h={950}>
-      <Container w={400} bg='grey' pb='md' bdrs={30}>
+      <Container w={400} bg='var(--mantine-color-default)' bd='2px solid var(--mantine-color-default-border)' pb='md' pt='md' bdrs={30}>
         <form onSubmit={form.onSubmit(handleSubmit)}>
           <Flex gap='md' direction='column' align='stretch'>
-            <h1>Login</h1>
+            <Center><h1>Login</h1></Center>
             <TextInput
               size='lg'
               placeholder='email'

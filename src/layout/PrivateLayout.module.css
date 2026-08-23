@@ -13,4 +13,5 @@
     display: flex;
     grid-area: content;
     width: 100%;
+    background-color: var(--mantine-color-body);
 }

@@ -4,7 +4,7 @@ const HomePage = () =>
 {
     return(
         <>
-            <h1 style={{color: 'white'}}>Вы не авторизованы</h1>
+            <h1 >Вы не авторизованы</h1>
             <Link to='/login'>Авторизоваться</Link>
         </>
     )

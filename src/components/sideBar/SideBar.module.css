@@ -23,5 +23,5 @@
 }
 .active
 {
-    background-color: var(--mantine-color-body);
+    background-color: var(--mantine-primary-color-dark);
 }

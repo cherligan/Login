@@ -16,7 +16,7 @@
                     },
                     {
                         "type": "toggle",
-                        "value": true
+                        "value": false
                     }
                 ]
             },

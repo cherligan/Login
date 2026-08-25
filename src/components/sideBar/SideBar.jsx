@@ -1,15 +1,37 @@
 import  styles  from './SideBar.module.css';
-import { NavLink } from 'react-router-dom';
+import { NavLink as RouterNavLink } from 'react-router-dom';
 
+import { NavLink } from '@mantine/core';
 
 const Sidebar = ({data}) =>
 {
     return(
         <aside className={styles.sidebar}>
             {data.items.map(item => (
-                <NavLink key={item.to} to={item.to} className={({isActive}) => isActive ? styles.active : styles.link}>
-                    {item.text}
-                </NavLink>
+                item.children ? 
+                (
+                    <NavLink 
+                    key={item.to}
+                    label={item.text}
+                    >
+                        {item.children.map(child => (
+                            <NavLink
+                                key={child.to}
+                                label={child.text}
+                                component={RouterNavLink}
+                                to={child.to}
+                            />
+                        ))}
+                    </NavLink>
+                ) :
+                (
+                    <NavLink
+                        key={item.to}
+                        label={item.text}
+                        component={RouterNavLink}
+                        to={item.to}
+                    />
+                )
             ))}
         </aside>
     )

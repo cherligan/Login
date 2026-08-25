@@ -14,7 +14,20 @@
         {
             "type": "link",
             "text": "Settings",
-            "to": "/settings"
+            "to": "/settings",
+            "children":
+            [
+                {
+                    "type": "link",
+                    "text": "Settings",
+                    "to": "/settings"
+                },
+                {
+                    "type": "link",
+                    "text": "overview",
+                    "to": "/overview"
+                }
+            ] 
         }
     ]
 }

@@ -10,11 +10,7 @@
 .link,
 .active
 {
-    display: flex;
-    align-items: center;
-    padding: 20px;
     width: 100%;
-    text-decoration: none;
     color: var(--mantine-color-text);
 }
 .link:hover
@@ -23,5 +19,5 @@
 }
 .active
 {
-    background-color: var(--mantine-primary-color-dark);
+    background-color: var(--mantine-color-body);
 }

@@ -1,12 +1,12 @@
 import { useContext } from 'react';
-import { replace, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { AuthContext } from '../../provider/AuthProvider';
 
 import { Center, Flex, Checkbox, Container, TextInput, Button } from '@mantine/core';
 import { useForm } from '@mantine/form';
 export const LoginPage = () =>
 {
-  const {isAuth, login} = useContext(AuthContext);
+  const {login} = useContext(AuthContext);
   const navigate = useNavigate();
 
   const form = useForm({
@@ -20,12 +20,12 @@ export const LoginPage = () =>
     validate: 
     {
       email: (value) => (/^\S+@\S+$/.test(value) ? null : 'Invalid email'),
+      password: (value) => (value.length >= 4 ? null : "To short password"),
     },
   });
   const handleSubmit = (values) =>
   {
     login();
-    console.log(values);
     navigate('/profile');
   }
   return(

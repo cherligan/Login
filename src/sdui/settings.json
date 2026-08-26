@@ -16,12 +16,16 @@
                     },
                     {
                         "type": "toggle",
-                        "value": false
+                        "id": "autoTun",
+                        "size": "lg",
+                        "defaultValue": false
                     }
                 ]
             },
             {
                 "type": "button",
+                "size": "lg",
+                "variant": "outline",
                 "text": "Сохранить"
             }
         ]

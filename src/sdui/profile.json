@@ -13,10 +13,6 @@
             {
                 "type": "label2",
                 "text": "Secondary text, nothing important"
-            },
-            {
-                "type": "button",
-                "text": "Сохранить"
             }
         ]
     }

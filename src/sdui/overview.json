@@ -13,10 +13,6 @@
             {
                 "type": "label2",
                 "text": "Something text to check work of SDUI label2"
-            },
-            {
-                "type": "button",
-                "text": "Сохранить"
             }
         ]
     }

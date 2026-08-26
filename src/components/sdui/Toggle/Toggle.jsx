@@ -1,24 +1,17 @@
 import { Switch } from '@mantine/core';
-import { useEffect, useState } from 'react';
-export const Toggle = () =>
+import { useContext} from 'react';
+import { SettingsContext } from '../../../provider/SettingsProvider.jsx';
+export const Toggle = ({id, defaultValue, size}) =>
 {
-    const [checked, setChecked] = useState(() =>
-    {
-        const saved = localStorage.getItem('toggle');
-        return saved === 'true';
-    });
+    const {settings, updateSettings} = useContext(SettingsContext);
 
-    useEffect(() =>
-    {
-        localStorage.setItem('toggle', checked);
-    }, [checked]);
-
+    const value = settings[id] ?? defaultValue;
     return(
         <Switch
-            checked={checked}
-            onChange={(e) => setChecked(e.currentTarget.checked)}
+            checked={value}
+            onChange={(e) => updateSettings(id, e.currentTarget.checked)}
             color='var(--mantine-primary-color-filled)'
-            size='md'
+            size={size}
         />
     )
 }

@@ -1,9 +1,22 @@
 import { Button as MantineButton } from '@mantine/core';
+import { useContext} from 'react';
+import { SettingsContext } from '../../../provider/SettingsProvider.jsx';
 
-const Button = ({text}) =>
+export const Button = ({text, variant, size}) =>
 {
+    const {settings} = useContext(SettingsContext);
+    const handleClick = () =>
+    {
+        console.log(settings);
+        // post - запрос
+    };
     return(
-        <MantineButton variant='filled'>{text}</MantineButton>
+        <MantineButton 
+            size={size} 
+            variant={variant}
+            onClick={handleClick}
+        >
+            {text}
+        </MantineButton>
     )
 }
-export {Button}

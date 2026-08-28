@@ -23,6 +23,26 @@
                 ]
             },
             {
+                "type": "dropList",
+                "group": "TUN",
+                "id": "tun",
+                "items":
+                [
+                    {
+                        "label": "Sing-box",
+                        "value": "sing-box"
+                    },
+                    {
+                        "label": "Happ-tun",
+                        "value": "happ-tun"
+                    },
+                    {
+                        "label": "V2ray-tun",
+                        "value": "v2ray-tun"
+                    }
+                ]
+            },
+            {
                 "type": "button",
                 "size": "lg",
                 "variant": "outline",
